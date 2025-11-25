@@ -1,0 +1,17 @@
+# Cache
+caches/
+
+# Working directories
+workspace/
+
+# Secret files
+secrets/
+secret.*
+*.enc
+*.key
+users/
+.env
+
+# Log files
+logs/
+*.log
